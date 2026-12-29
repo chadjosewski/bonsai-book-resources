@@ -7,7 +7,7 @@
         <date>2027-01-04</date>
     </info>
     <specifications>
-        <specification name="Walls are classified" ifcVersion="IFC4" description="Every wall, or its type, has a Uniclass reference (Chapter 26).">
+        <specification name="Walls are classified" ifcVersion="IFC4" description="Every wall, or its type, has a Uniclass reference (Chapter 31).">
             <applicability minOccurs="0" maxOccurs="unbounded">
                 <entity>
                     <name>
@@ -23,7 +23,7 @@
                 </classification>
             </requirements>
         </specification>
-        <specification name="Doors are classified" ifcVersion="IFC4" description="Every door, or its type, has a Uniclass reference (Chapter 26).">
+        <specification name="Doors are classified" ifcVersion="IFC4" description="Every door, or its type, has a Uniclass reference (Chapter 31).">
             <applicability minOccurs="0" maxOccurs="unbounded">
                 <entity>
                     <name>

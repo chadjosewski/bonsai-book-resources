@@ -7,7 +7,7 @@
         <date>2027-01-04</date>
     </info>
     <specifications>
-        <specification name="Walls have layers" ifcVersion="IFC4" description="Every wall has a material layer set, through its type (Chapter 14).">
+        <specification name="Walls have layers" ifcVersion="IFC4" description="Every wall has a material layer set, through its type (Chapter 15).">
             <applicability minOccurs="0" maxOccurs="unbounded">
                 <entity>
                     <name>

@@ -1,7 +1,7 @@
 """KMU Architekten: the checks every model passes before it's issued (office standard § 7).
 
 Usage:
-    python check_issue.py <model.ifc> [--config issue-checks.json] [--as RHQ-KMU-A-ZZ-M3-ARC-0001.ifc]
+    python check_issue.py <model.ifc> [--config issue-checks.json] [--as RHQ-KMU-ZZ-ZZ-M3-ARC-0001.ifc]
 
 Runs every check, prints one line per check (PASS or FAIL, with what failed), and exits with 1 if
 any check failed, so it can stop a Git commit or a CI job. The project's own values (its IDS files,
