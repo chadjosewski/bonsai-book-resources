@@ -3,12 +3,12 @@
     <info>
         <title>Exercise 6: common property sets</title>
         <version>1.0</version>
-        <description>Chapter 25: the common properties every office model carries</description>
+        <description>Chapter 30: the common properties every office model carries</description>
         <author>training@kmu-architekten.example</author>
         <date>2026-12-16</date>
     </info>
     <specifications>
-        <specification name="Walls say whether they're external and load-bearing" ifcVersion="IFC4" description="Pset_WallCommon's IsExternal and LoadBearing on every wall, so energy and structure can select them (Chapter 25).">
+        <specification name="Walls say whether they're external and load-bearing" ifcVersion="IFC4" description="Pset_WallCommon's IsExternal and LoadBearing on every wall, so energy and structure can select them (Chapter 30).">
             <applicability minOccurs="0" maxOccurs="unbounded">
                 <entity>
                     <name>
@@ -35,7 +35,7 @@
                 </property>
             </requirements>
         </specification>
-        <specification name="Walls have a fire rating" ifcVersion="IFC4" description="Pset_WallCommon.FireRating, as the fire strategy gives it (Chapter 25).">
+        <specification name="Walls have a fire rating" ifcVersion="IFC4" description="Pset_WallCommon.FireRating, as the fire strategy gives it (Chapter 30).">
             <applicability minOccurs="0" maxOccurs="unbounded">
                 <entity>
                     <name>
@@ -54,7 +54,7 @@
                 </property>
             </requirements>
         </specification>
-        <specification name="Doors have a fire rating" ifcVersion="IFC4" description="Pset_DoorCommon.FireRating, on the door type (Chapter 25).">
+        <specification name="Doors have a fire rating" ifcVersion="IFC4" description="Pset_DoorCommon.FireRating, on the door type (Chapter 30).">
             <applicability minOccurs="0" maxOccurs="unbounded">
                 <entity>
                     <name>
@@ -73,7 +73,7 @@
                 </property>
             </requirements>
         </specification>
-        <specification name="Windows have a U-value" ifcVersion="IFC4" description="Pset_WindowCommon.ThermalTransmittance, on the window type (Chapter 25).">
+        <specification name="Windows have a U-value" ifcVersion="IFC4" description="Pset_WindowCommon.ThermalTransmittance, on the window type (Chapter 30).">
             <applicability minOccurs="0" maxOccurs="unbounded">
                 <entity>
                     <name>

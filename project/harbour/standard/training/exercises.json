@@ -5,7 +5,7 @@
       "title": "Walls",
       "chapters": [
         14,
-        23
+        16
       ],
       "start": "13-libraries.ifc",
       "solution": "14-walls.ifc",
@@ -14,7 +14,7 @@
         {
           "name": "Walls are typed",
           "class": "IfcWall",
-          "text": "Every wall comes from a type, so it can be changed in one place (Chapter 14)."
+          "text": "Every wall comes from a type, so it can be changed in one place (Chapter 16)."
         }
       ]
     },
@@ -22,7 +22,7 @@
       "id": 2,
       "title": "Doors and windows",
       "chapters": [
-        18
+        21
       ],
       "start": "17-structure.ifc",
       "solution": "18-openings.ifc",
@@ -31,12 +31,12 @@
         {
           "name": "Doors are typed",
           "class": "IfcDoor",
-          "text": "Every door comes from a type, so it can be changed in one place (Chapter 18)."
+          "text": "Every door comes from a type, so it can be changed in one place (Chapter 21)."
         },
         {
           "name": "Windows are typed",
           "class": "IfcWindow",
-          "text": "Every window comes from a type, so it can be changed in one place (Chapter 18)."
+          "text": "Every window comes from a type, so it can be changed in one place (Chapter 21)."
         }
       ]
     },
@@ -44,7 +44,7 @@
       "id": 3,
       "title": "Spaces",
       "chapters": [
-        21
+        24
       ],
       "start": "20-coverings.ifc",
       "solution": "21-spaces.ifc",
@@ -55,7 +55,7 @@
       "id": 4,
       "title": "Material data",
       "chapters": [
-        24
+        29
       ],
       "start": "23-types.ifc",
       "solution": "24-materials.ifc",
@@ -66,7 +66,7 @@
       "id": 5,
       "title": "Classification",
       "chapters": [
-        26
+        31
       ],
       "start": "25-psets.ifc",
       "solution": "26-classification.ifc",
@@ -77,7 +77,7 @@
       "id": 6,
       "title": "Common property sets",
       "chapters": [
-        25
+        30
       ],
       "start": "24-materials.ifc",
       "solution": "25-psets.ifc",
@@ -89,7 +89,7 @@
           "class": "IfcDoor",
           "pset": "Pset_DoorCommon",
           "property": "FireRating",
-          "text": "Set FireRating on the door type, not on each door, so every door of the type has it and changing it is one edit (Chapter 25)."
+          "text": "Set FireRating on the door type, not on each door, so every door of the type has it and changing it is one edit (Chapter 30)."
         }
       ]
     }

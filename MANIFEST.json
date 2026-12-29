@@ -1,5 +1,5 @@
 {
- "edition": "1.7.0",
+ "edition": "1.7.1",
  "note": "Check a download with its SHA-256.",
  "files": [
   {
@@ -349,8 +349,8 @@
   },
   {
    "path": "kits/chapter-109-kit.zip",
-   "bytes": 74616602,
-   "sha256": "b328b55d8fef3bfab4e0cd325b7ede16660331b3c9770f49cff54957ef1b9892"
+   "bytes": 74616608,
+   "sha256": "5406dd786bf1ba7addccbd7f66bbe699a5a5dabb35aaacafab83df46f511f3f7"
   },
   {
    "path": "movies/109-F01-hafenstrasse.mp4",
@@ -2434,8 +2434,8 @@
   },
   {
    "path": "project/harbour/BRIEF.md",
-   "bytes": 30511,
-   "sha256": "18f31a913589ec8ece470940da1e45d03557507af15fa128a4e81a3814bf675d"
+   "bytes": 30519,
+   "sha256": "d948ece3c2fb3c77d0605fc731294d0cd4ece3ef9b9879959fc7fde79d8888e6"
   },
   {
    "path": "project/harbour/analysis/airflow.ipynb",
@@ -2469,8 +2469,8 @@
   },
   {
    "path": "project/harbour/bep/RHQ-deliverables.csv",
-   "bytes": 1228,
-   "sha256": "91f9b423ad2ca008481c25e8c9d8866232ca37aec7d476ecde3f5c692a0c932b"
+   "bytes": 1239,
+   "sha256": "cb9220893637f9b281a76dc742512ea7ca50929ff3d288eba563595a296b9818"
   },
   {
    "path": "project/harbour/bep/check_register.py",
@@ -2479,8 +2479,8 @@
   },
   {
    "path": "project/harbour/bep/close_tender_gap.py",
-   "bytes": 4168,
-   "sha256": "45b56912e7679538003b83ef3fd523ca3cacdd356054a3efad7ad581639b69b3"
+   "bytes": 4169,
+   "sha256": "a5eecb5f2ad9103e0c9d1b3351c9c83b0703e11545fd56a48714cf0c76862651"
   },
   {
    "path": "project/harbour/bep/services_ids.py",
@@ -2964,13 +2964,13 @@
   },
   {
    "path": "project/harbour/standard/KMU-office-standard.md",
-   "bytes": 4520,
-   "sha256": "a9ba5dac558bdde212575211c5084d98bfee9fd045289f23a1b12f22d876cb46"
+   "bytes": 4521,
+   "sha256": "052479a3666f82b23e08f560fd27f2eb7063468808feb29a00b2a23a7e21c9e2"
   },
   {
    "path": "project/harbour/standard/check_issue.py",
-   "bytes": 7047,
-   "sha256": "0a646e628b17cab92c89e9dbbc8cb389a97352ae2f1140d49b123ac60dca2db5"
+   "bytes": 7048,
+   "sha256": "bb00fb5c62c7cbe42a0edc51a9a2d89940ecb37f468e26a20f3867414ba0aea7"
   },
   {
    "path": "project/harbour/standard/classification/KMU-DIN276.ifc",
@@ -3025,37 +3025,37 @@
   {
    "path": "project/harbour/standard/training/exercises.json",
    "bytes": 2312,
-   "sha256": "b6a4d3cbfc206e11116d9901c76ab30bbdf260f3addb8a3cf1d4d148f550fcfd"
+   "sha256": "a9c0f29e26751d42bbfeb7474d9294e1974804a6f9a45552ce5374b04b460cfb"
   },
   {
    "path": "project/harbour/standard/training/ids/01-walls.ids",
    "bytes": 1817,
-   "sha256": "1faabf850cafba7a549b8ac6a43b8bdbe718daff29bda2bff5e9a90cc48bb65f"
+   "sha256": "6ad7544d0ca39a72d09674d0c3d8823a464c84435a3f31695edd8cdf8b4a7efb"
   },
   {
    "path": "project/harbour/standard/training/ids/02-openings.ids",
    "bytes": 2091,
-   "sha256": "5ee6b2fdf70867fc6702c977b9bbd189152806e673dc605737dfa7629e3831f1"
+   "sha256": "5e6d50e59a659c4661435255570da044b0e9f496387f0d0a089c80989d030b27"
   },
   {
    "path": "project/harbour/standard/training/ids/03-spaces.ids",
    "bytes": 2519,
-   "sha256": "d3b2bb2b59ad736cead5f0882098537204ea6965244c4b2b9bd4b370af2d387d"
+   "sha256": "07eadb1bb3071a8579da3eb729e2b2ed670b2217b02278ae5f7b40178d3afebc"
   },
   {
    "path": "project/harbour/standard/training/ids/04-materials.ids",
    "bytes": 2601,
-   "sha256": "f83b33f3afef12067848aecc67d290bca2567cca14bbea42ad08bc496b6e458f"
+   "sha256": "dbf722e9a9e4323d7f0854f39c5b987d638c2273e867f7a9d0e4b77422bbed37"
   },
   {
    "path": "project/harbour/standard/training/ids/05-classification.ids",
    "bytes": 1890,
-   "sha256": "a3954d7f53aec2700e3c8071101d3d7a1864045be238616d39b3a368a29ec6ac"
+   "sha256": "3824a460bc268bd25a0991294e8a3e88d6b8c574379fd4b84bd82dd00f532e6e"
   },
   {
    "path": "project/harbour/standard/training/ids/06-psets.ids",
    "bytes": 4485,
-   "sha256": "f955b472abb3e230f4fc7056f8222a9078b6d68f1acf3b120c455452c395f7a3"
+   "sha256": "a247a9381c2c363cb100f195c776c87e3c41426c386d0b4e03ea5180135fc698"
   },
   {
    "path": "project/harbour/standard/training/mutants.py",
@@ -3124,128 +3124,128 @@
   },
   {
    "path": "project/kmu/19-stair.ifc",
-   "bytes": 108523,
-   "sha256": "a7ed526c46adbce9dea8875c21828b7d686dc378fb8fd437cd145af823565a88"
+   "bytes": 108525,
+   "sha256": "89297413f1f0b56ba2dcaef7012f9e098598e66ce6893279835c9e83f06841fc"
   },
   {
    "path": "project/kmu/20-coverings.ifc",
-   "bytes": 114827,
-   "sha256": "04ec4a07d649a1da34174ab70b2e2e49837132bc648bd128e5ee4d3f84fcda10"
+   "bytes": 114829,
+   "sha256": "2f6e3b15c6faba0283018d3f4d739d581264004f582a3f50ad334d8420e6ad8e"
   },
   {
    "path": "project/kmu/21-spaces.ifc",
-   "bytes": 142363,
-   "sha256": "2197233fa0abef84c24d57aa8926ba6fc5aa35e937150784a9b4fa64f619f4e8"
+   "bytes": 142365,
+   "sha256": "3c7904e6d0c4ecb08cb7e558261254a2ef827dc5076223824eb3048491b20d3c"
   },
   {
    "path": "project/kmu/22-custom-elements.ifc",
-   "bytes": 143264,
-   "sha256": "de409ee2b5c3e42f0861f0e7ced2f98c3f4f63a7e86554c63a26bf106d5624cc"
+   "bytes": 143266,
+   "sha256": "79139d27ac78a6ddb53aa2e5500cc55ad0249b8e804d99e131e0f43a798a3851"
   },
   {
    "path": "project/kmu/23-types.ifc",
-   "bytes": 132728,
-   "sha256": "92d04d6731b2c4fd6cad680e00985f89433ffd8da8dbfbd97f624e54df99f6e1"
+   "bytes": 132730,
+   "sha256": "06aea61c439e1243564f91e8282c222923b1968958249ef163f3cfc8f884f6c9"
   },
   {
    "path": "project/kmu/24-materials.ifc",
-   "bytes": 138608,
-   "sha256": "6eb15a264c3c9a9caf77db8bce3290fe145f483d41ef971ff1b0d050558bb34e"
+   "bytes": 138610,
+   "sha256": "00df82094020e4224cfb22e6f57e5d737a480c3837e50cdeb015a40717350cf3"
   },
   {
    "path": "project/kmu/25-psets.ifc",
-   "bytes": 142161,
-   "sha256": "fbf2cc3e23e50ff368a19db9c366433adb34243b0eb0ec66911a8cf0c5a5c27d"
+   "bytes": 142163,
+   "sha256": "d8cd178d924adacaa8092b73b1f4f472ca59f5b0c041d355f35805ffac5e058e"
   },
   {
    "path": "project/kmu/26-classification.ifc",
-   "bytes": 144817,
-   "sha256": "bc7afc9b80b066b06d25d4cf30d7b9455e9e99d42dbceeb0eebf178dbfa238c6"
+   "bytes": 144819,
+   "sha256": "6bab501c2594f5b9e2f5cc68a3a20bf6c2efff9c1acf1d35fbad38d311686ec0"
   },
   {
    "path": "project/kmu/27-bulk.ifc",
-   "bytes": 147791,
-   "sha256": "14926508ef6444f03b3d6a8da0551a7ae0c435cdf2b5064e720ccdf08185c6ab"
+   "bytes": 147793,
+   "sha256": "00f6dd3f1eca4269154b84ba2ad36eaf0fe7a69353a9761cd42466be8541819a"
   },
   {
    "path": "project/kmu/28-validated.ifc",
-   "bytes": 148516,
-   "sha256": "66fcf9b271e24603185d75ef0f897310b03cab1bfc895b72495430a2a7101e0b"
+   "bytes": 148518,
+   "sha256": "f60088bb7e2d755f6476f119caff2c609d6957bfabc10b879fdcdccd914a2cbe"
   },
   {
    "path": "project/kmu/29-drawings.ifc",
-   "bytes": 183532,
-   "sha256": "3f2bfbc2c25e1e1e5ce82c3e07f101f20fc7d34ecef07f7a161f583687b867c1"
+   "bytes": 183534,
+   "sha256": "6dee0c031e04daaaf3116f460a2c00ec0dbfb0ae0e7c6b82b1b43a26af45d292"
   },
   {
    "path": "project/kmu/30-annotation.ifc",
-   "bytes": 190690,
-   "sha256": "68d702407fccd2652568a493b631eef53a98664e375e1f509fa3dc7b7cd54e55"
+   "bytes": 190692,
+   "sha256": "cebe0d75fe641c9c86e0821847670ea373821a90ede20d8de61c14399ec05e76"
   },
   {
    "path": "project/kmu/31-styles.ifc",
-   "bytes": 190666,
-   "sha256": "aade37ce237a13425074a656a0ebd488c799c1d3c5a203cfc009933ceb9c07f9"
+   "bytes": 190668,
+   "sha256": "e11e3a7006c7728c9bd58e1dad5918d1c7936049df7e6be50c334b8211924cc4"
   },
   {
    "path": "project/kmu/32-sheets.ifc",
-   "bytes": 192320,
-   "sha256": "4a08551b02c04860baaafe195d07d009ec13840d34a915a24fe65c3add5a6b4e"
+   "bytes": 192322,
+   "sha256": "9a0ddc4f62bc043a50e1256739357816840edd49537b1f834d02f5c60e0e4af7"
   },
   {
    "path": "project/kmu/33-schedules.ifc",
-   "bytes": 193417,
-   "sha256": "beb2b20174935a49c86334566bfe1124ccb9d4442c4c270a5a98b972f6cee49a"
+   "bytes": 193419,
+   "sha256": "b983190d99c1e3d2c1b988f59e72d458ad0a0fcba5a44a3cd0df8535c4b52f62"
   },
   {
    "path": "project/kmu/34-quantities.ifc",
-   "bytes": 196916,
-   "sha256": "4913831fa38ee2a5612c611f5d37a8c1e2257618a1ff4cd2fd9c52cbb77bde9a"
+   "bytes": 196918,
+   "sha256": "b08718115c0375f8b98717b2ca5761526578493b18c4b73295bb7c7beb5f0e5d"
   },
   {
    "path": "project/kmu/35-costs.ifc",
-   "bytes": 201069,
-   "sha256": "fe5be1963551cdf922fbe58c56c4ca899ce5e400943ab88cfa003fce2647d38c"
+   "bytes": 201071,
+   "sha256": "6c9c83ce23b70d5836970a780e20e348e7022762a85f18141dbe8fbfbd7e93f2"
   },
   {
    "path": "project/kmu/36-work-schedule.ifc",
-   "bytes": 210381,
-   "sha256": "b726d066dd8fd3382ed81046ef4d3a1821a97466304eec3c941d33bab4884a90"
+   "bytes": 210383,
+   "sha256": "520f9382d1a4beac32e4eb3fbfd957228b89a37f17b03f91c3f606f6e4bfe3cd"
   },
   {
    "path": "project/kmu/37-structural.ifc",
-   "bytes": 219829,
-   "sha256": "c1999b19e8f044f8cc33b1b1f202dda768154187655e099f72ce300f4b0386c0"
+   "bytes": 219831,
+   "sha256": "4947b917cb329051e5c2849812bc1b99844f560627cd1062b1cf832271c0c489"
   },
   {
    "path": "project/kmu/38-services.ifc",
-   "bytes": 228129,
-   "sha256": "f27fc863c0c10ddba43961e6924735177da9e74da846eb8c17946abe2430b32a"
+   "bytes": 228131,
+   "sha256": "e11e8a8bf550b6ba7f7bedf9ec433cbdc94c41327c7750aa4e6f5a765eca75b1"
   },
   {
    "path": "project/kmu/39-handover.ifc",
-   "bytes": 230624,
-   "sha256": "d8204e2dda016d36eac9fd8b6996f23439dcda800c80828fb5fbd91bf4443efa"
+   "bytes": 230626,
+   "sha256": "3c7a51306a2fb62169b8d206135cc6129cf4b012e294e6d85e35ed5fda2952e3"
   },
   {
    "path": "project/kmu/40-federated.ifc",
-   "bytes": 222918,
-   "sha256": "623509d894e16412499923904d40209f2375c35df13350b35d32e5b08a1bc632"
+   "bytes": 222920,
+   "sha256": "6a10f22c8c44307cd8615a7772571586262d4d572c0b2051cf1b9b9e64b34fa5"
   },
   {
    "path": "project/kmu/42-render.ifc",
-   "bytes": 235007,
-   "sha256": "035a33254bfe1fe406388803d6e792db7912480796d727884ebc20f8bf837c58"
+   "bytes": 235009,
+   "sha256": "c5b4ec6289ede4a4d8cf508a3e8dd584d93f47a893bc26256c3b09991c5409a3"
   },
   {
    "path": "project/kmu/58-validated.ifc",
-   "bytes": 235099,
-   "sha256": "5b0bd860f62b502c7a9707cc5649cd2200939a7752a5c02be12dabcfc89c927f"
+   "bytes": 235101,
+   "sha256": "83f511f33e4ebb66bee532183d9c01db3c775950ada6c4a021469f9372dca7ae"
   },
   {
    "path": "project/kmu/82-scripted.ifc",
-   "bytes": 236755,
-   "sha256": "085ef3724ef9c24fd22b35f9f128f68003abc7014524463bffdb3cc4acbd924b"
+   "bytes": 236757,
+   "sha256": "76ae88ddbe4e0893081c7494fbf4c54b35c6bbcfa3829f5a9824289f6a66ce2e"
   },
   {
    "path": "project/kmu/bcf/kmu-coordination.bcf",
@@ -3384,8 +3384,8 @@
   },
   {
    "path": "project/kmu/validation/42-validation-exercise.ifc",
-   "bytes": 239051,
-   "sha256": "24f61045c01812374ec6279ed0dfec1c19b09af3b2fbf27fab8b6e84a4adc5ae"
+   "bytes": 239053,
+   "sha256": "bd56c8a779c10fb25414b894d62c2e4ef65a332bf1d06953159c03021f5ad306"
   },
   {
    "path": "project/kmu/validation/routes-log.txt",

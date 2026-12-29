@@ -78,7 +78,7 @@ print("written:", written)
 if skipped:
     print(f"no value for {len(skipped)} windows:", sorted({f"{n} {'/'.join(s) or 'no status'}" for n, s in skipped}))
 
-row = {"Container": "RHQ-KMU-A-ZZ-M3-ARC-0001.ifc", "Originator": "KMU", "Stage": "Tender",
+row = {"Container": "RHQ-KMU-ZZ-ZZ-M3-ARC-0001.ifc", "Originator": "KMU", "Stage": "Tender",
        "Requirements": "ids/RHQ-EIR-design.ids;ids/RHQ-EIR-tender.ids", "File": str(pathlib.Path(target).resolve())}
 problems, results = check_register.check(row, "Tender")
 for name, verdict, failures in results:

@@ -6,7 +6,7 @@ Version 1.0, December 2026. Kept in the office's `kmu-standard` Git repository w
 
 | Item | Rule | Example |
 | --- | --- | --- |
-| Model files | `<project>-<originator>-<volume>-<level>-<type>-<discipline>-<number>.ifc`, ISO 19650-2 fields | `RHQ-KMU-A-ZZ-M3-ARC-0001.ifc` |
+| Model files | `<project>-<originator>-<volume>-<level>-<type>-<discipline>-<number>.ifc`, ISO 19650-2 fields | `RHQ-KMU-ZZ-ZZ-M3-ARC-0001.ifc` |
 | Project code | Three letters, agreed at appointment | `RHQ` |
 | Originator | The company's code: `KMU`, `SRG`, `HTS`, `EPK`, `VMW` | `KMU` |
 | Volume | `A`, `B` per building, `ZZ` for the whole site | `A` |

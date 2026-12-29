@@ -199,7 +199,7 @@ Each discipline model is its own IFC file and, in the book, its own Git reposito
 | `ELE` | Electrical | Elektroplan KA | Power, lighting, containment, photovoltaics |
 | `SIT` | Site | Vermessung Weber | Survey, terrain, existing trees, external works |
 
-File names follow an ISO 19650-style pattern: `RHQ-<originator>-<volume>-<level>-M3-<discipline>-<number>.ifc`, for example `RHQ-KMU-A-ZZ-M3-ARC-0001.ifc` for the whole of Building A's architecture. The book explains the pattern in the chapter on office standards. Originator codes *(proposed 2026-12-06)*: `KMU` (KMU Architekten), `SRG` (Statik Rhein GmbH), `HTS` (Haustechnik Süd), `EPK` (Elektroplan KA), `VMW` (Vermessung Weber).
+File names follow an ISO 19650-style pattern: `RHQ-<originator>-<volume>-<level>-M3-<discipline>-<number>.ifc`, for example `RHQ-KMU-ZZ-ZZ-M3-ARC-0001.ifc` for the architecture, which covers both buildings. The book explains the pattern in the chapter on office standards. Originator codes *(proposed 2026-12-06)*: `KMU` (KMU Architekten), `SRG` (Statik Rhein GmbH), `HTS` (Haustechnik Süd), `EPK` (Elektroplan KA), `VMW` (Vermessung Weber).
 
 ## 8. Phases and stages
 
